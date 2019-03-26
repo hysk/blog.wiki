@@ -7,6 +7,9 @@ brew install mongodb
 
 
 mongod --config /usr/local/etc/mongod.conf
+
+sudo mongod --dbpath /var/lib/mongodb/ --logpath /var/log/mongodb.log
+
 # Ctrl-cで停止
 
 # setup client folder
