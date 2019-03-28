@@ -46,3 +46,10 @@ npm start
 cd server
 npm install --save express
 npm install --save body-parser cors morgan
+
+
+CSS(ress.css)
+```
+cd client
+npm install --save ress
+```
