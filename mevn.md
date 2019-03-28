@@ -18,6 +18,8 @@ npm install -g vue-cli
 vue init webpack client
 
 cd client
+npm install -save axios
+
 npm run dev
 
 
