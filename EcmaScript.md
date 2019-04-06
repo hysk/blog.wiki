@@ -7,7 +7,11 @@
 
 [Versions](https://www.w3schools.com/js/js_versions.asp)
 
-
+# ES6
+* let const
+* Default Parameter Values
+* Arrow Functions
+ 
 # 周辺ツールなどをざっくりと
 ## Babel
 * JSのコンパイラ
